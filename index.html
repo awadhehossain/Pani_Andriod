@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="bn">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>পানি · Pani: daily water tracker</title>
+    <meta name="description" content="প্রতিদিন কতটা পানি খেলেন, হিসাব রাখুন। Track the water you drink each day with a 3D glass, streaks, reports and reminders, in Bangla and English." />
+    <meta name="theme-color" content="#e4f5fc" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <!-- Apply the saved theme before first paint so there is no flash. -->
+    <script>
+      ;(function () {
+        var t
+        try {
+          t = localStorage.getItem('pani:v1:theme')
+        } catch (e) {}
+        if (t !== 'light' && t !== 'dark') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+        document.documentElement.dataset.theme = t
+      })()
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>এই অ্যাপ চালাতে JavaScript লাগবে। This app needs JavaScript.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

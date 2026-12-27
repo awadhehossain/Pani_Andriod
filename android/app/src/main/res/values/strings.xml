@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Pani</string>
+    <string name="title_activity_main">Pani</string>
+    <string name="package_name">com.awadhehossain.pani</string>
+    <string name="custom_url_scheme">com.awadhehossain.pani</string>
+</resources>

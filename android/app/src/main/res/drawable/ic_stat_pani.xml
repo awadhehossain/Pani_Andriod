@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A glass of water in one colour: the notification icon, and the icon on phones with themed icons. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <path
+        android:pathData="M14,8h36l-3.7,42.4a6,6 0 0 1,-6 5.6H23.7a6,6 0 0 1,-6 -5.6Z"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="5"
+        android:strokeLineJoin="round" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M20.6,28c3.8,-2.6 7.600,-2.6 11.4,0s7.600,2.600 11.4,0l-1.900,21.200a2.400,2.400 0 0 1,-2.400 2.200H24.900a2.400,2.400 0 0 1,-2.400 -2.200Z" />
+</vector>
